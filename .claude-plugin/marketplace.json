@@ -1,0 +1,53 @@
+{
+  "name": "cc-thingz-snjr-use",
+  "owner": {
+    "name": "Sanjar Usman"
+  },
+  "plugins": [
+    {
+      "name": "brainstorm",
+      "source": "./plugins/brainstorm",
+      "description": "Collaborative design through structured brainstorming phases"
+    },
+    {
+      "name": "review",
+      "source": "./plugins/review",
+      "description": "Code review tools: PR analysis, interactive diff annotation, writing style"
+    },
+    {
+      "name": "planning",
+      "source": "./plugins/planning",
+      "description": "Structured implementation planning with interactive review"
+    },
+    {
+      "name": "release-tools",
+      "source": "./plugins/release-tools",
+      "description": "Release automation with semantic versioning and notes generation"
+    },
+    {
+      "name": "thinking-tools",
+      "source": "./plugins/thinking-tools",
+      "description": "Dialectic analysis, second opinions, root cause investigation"
+    },
+    {
+      "name": "workflow",
+      "source": "./plugins/workflow",
+      "description": "Knowledge capture, course correction, clipboard utilities"
+    },
+    {
+      "name": "skill-eval",
+      "source": "./plugins/skill-eval",
+      "description": "Ensures skill evaluation before every response"
+    },
+    {
+      "name": "dev-core",
+      "source": "./plugins/dev-core",
+      "description": "TDD, systematic debugging, verification, git worktrees, branch finishing"
+    },
+    {
+      "name": "dev-agents",
+      "source": "./plugins/dev-agents",
+      "description": "Subagent-driven development and parallel agent dispatching"
+    }
+  ]
+}

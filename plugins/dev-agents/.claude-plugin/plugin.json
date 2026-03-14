@@ -1,0 +1,9 @@
+{
+  "name": "dev-agents",
+  "description": "Subagent-driven development and parallel agent dispatching for autonomous coding workflows",
+  "version": "1.0.0",
+  "author": {
+    "name": "Sanjar Usman"
+  },
+  "license": "MIT"
+}

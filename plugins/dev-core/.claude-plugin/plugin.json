@@ -1,0 +1,9 @@
+{
+  "name": "dev-core",
+  "description": "Core development practices: TDD, systematic debugging, verification, git worktrees, branch finishing",
+  "version": "1.0.0",
+  "author": {
+    "name": "Sanjar Usman"
+  },
+  "license": "MIT"
+}
